@@ -7,7 +7,7 @@
 
 ## 👨‍💻 About Me
 
-I’m a Technical Support Engineer with ~2 years of hands-on experience troubleshooting hardware, software, and network issues.
+I’m a Technical Support Engineer with 3+ years of hands-on experience troubleshooting hardware, software, and network issues.
 
 I enjoy solving real-world problems and building **practical learning tools** that simulate real scenarios  especially around Linux, monitoring, and system troubleshooting.
 
